@@ -1,0 +1,107 @@
+ *{
+    padding: 0;
+    margin: 0;
+ }
+ 
+/* 
+    ==========================
+    Start navbar section 
+    ==========================
+*/
+.nav-home a{
+    margin: 32px 21px 28px;
+    text-decoration: none;
+    display: inline-block;
+    font-family: cursive;
+    font-size: 21px;
+    color: #000;
+    letter-spacing: 1px;
+
+}
+/* 
+    ==========================
+    End navbar section 
+    ==========================
+*/
+
+/* 
+    ==========================
+    Start Header section 
+    ==========================
+*/
+.header-home {
+    background-image: url(../Image/66.jpg);
+    background-size: cover;
+    height: 700px;
+}
+
+.header-content{
+    text-align: center;
+    padding-top: 10%;
+
+}
+
+.header-content h2{
+
+    font-family: cursive;
+    font-size: 31px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    margin-bottom: 22px;
+
+}
+
+.header-home button{
+    background-color:#5b5ba9;
+    color: #fff;
+    border: none;
+    border-radius: 28px;
+    padding: 8px 22px ;
+    font-size: 17px;
+    letter-spacing: 1px;
+    margin-top: 12px;
+    margin-right: 14px; 
+} 
+
+/* 
+    ==========================
+    End Header section 
+    ==========================
+*/
+
+
+/* 
+    ==========================
+    Start enjoy section 
+    ==========================
+*/
+
+.enjoy{
+    text-align: center;
+    margin-top: 40px;
+}
+
+.enjoy h3{
+    font-size: 28px;
+    font-family: cursive;
+    letter-spacing: 1px;
+    word-spacing: -2px;
+    margin-bottom: 19px;
+}
+.enjoy h6{
+    font-size: 17px;
+    margin-bottom: 29px;
+    letter-spacing: 3px;
+}
+.enjoy img{
+    width: 300px;
+    margin-right: 20px ;
+    height: 450px;
+}
+
+/* 
+    ==========================
+    End enjoy section 
+    ==========================
+*/
+

@@ -1,0 +1,269 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* start Navbar section */
+nav {
+    height: 60px;
+    background-color: #212121;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    text-decoration: none;
+    color: #fff;
+    margin-left: 20px;
+    font-family: monospace;
+    letter-spacing: 1px;
+    font-size: 20px;
+}
+
+/* End Nav section */
+
+/* start header section */
+.home-header {
+    height: 630px;
+    background-image: url(../img/back.jpg);
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.home-header h2 {
+    font-size: 36px;
+    font-family: monospace;
+    margin-bottom: 15px;
+
+}
+
+.home-header h5 {
+    font-size: 19px;
+    margin-bottom: 20px;
+}
+
+.home-header button {
+
+    color: #fff;
+    background-color: #6f0f41;
+    font-family: monospace;
+    font-size: 19px;
+    padding: 10px 20px;
+    margin-right: 20px;
+    border: none;
+    border-radius: 5px;
+    letter-spacing: 2px;
+}
+
+.home-header button:nth-of-type(2) {
+    background-color: #2c9279;
+}
+
+/*
+================================
+ end header section
+================================
+ */
+
+/*
+================================
+ start main section
+================================
+ */
+.home-main {
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.home-main h2 {
+    text-align: center;
+    font-family: monospace;
+    font-weight: 800;
+    font-size: 28px;
+    letter-spacing: 1px;
+}
+
+.home-main hr {
+
+    background-color: #e62020;
+    border: none;
+    height: 4px;
+    /* border: 2px solid #e62020; */
+    width: 250px;
+    margin: auto;
+    margin-top: 10px;
+    margin-bottom: 40px;
+}
+
+.home-main-content {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    align-items: center;
+
+}
+
+.home-main-content p {
+    width: 40%;
+    letter-spacing: 2px;
+    line-height: 1.8;
+    font-family: monospace;
+    font-size: 23px;
+    text-align: center;
+}
+
+.home-main-content p::first-letter {
+
+    color: #e62020;
+    font-size: 30px;
+}
+
+.home-main-content img {
+    width: 40%;
+    margin-bottom: 50px;
+}
+
+/*
+================================
+ end main section
+================================
+ */
+
+/*
+================================
+ start home-artical section
+================================
+ */
+.Home-artical {
+
+    padding: 30px;
+    background-color: #f9f9f9;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.Home-artical div {
+    margin-top: 40px;
+    text-align: center;
+    background-color: #fff;
+    border: 1px solid #80808043;
+    width: 40%;
+    padding: 20px;
+}
+
+.Home-artical div img {
+    width: 91%;
+    height: 350px;
+}
+
+.Home-artical div p {
+    font-weight: 500;
+    font-family: monospace;
+    letter-spacing: 1px;
+    margin-top: 20px;
+    font-size: 19px;
+}
+
+/*
+================================
+ end home-artical section
+================================
+ */
+
+/*
+================================
+ start home-contact and home-footer section
+================================
+ */
+
+.Home-contact,
+.Home-footer {
+    height: 400px;
+    background-image: url(../img/contact\ us.gif);
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.Home-contact h2,
+.Home-footer h2 {
+    color: #fff;
+    font-family: monospace;
+    letter-spacing: 1px;
+    font-size: 31px;
+    margin-bottom: 26px;
+}
+
+.Home-contact form,
+.Home-footer form {
+    width: 80%;
+
+}
+
+.Home-contact form input,
+.Home-contact form textarea,
+.Home-footer form input {
+    width: 100%;
+    padding: 10px 20px;
+    margin-bottom: 26px;
+    font-size: 19px;
+    border: none;
+    border-radius: 2px;
+    letter-spacing: 1px;
+}
+
+.Home-contact form input:focus-visible,
+.Home-contact form textarea:focus-visible,
+.Home-footer input:focus-visible {
+    outline: 2px solid #a386e8;
+}
+
+.Home-contact form button,
+.Home-footer form button {
+    background-color: #212121;
+    color: #fff;
+    margin: auto;
+    display: block;
+    padding: 10px 31px;
+    border: none;
+    border-radius: 3px;
+    font-size: 21px;
+    letter-spacing: 2px;
+}
+
+/*
+================================
+ end home-contact and home-footer section
+================================
+ */
+
+
+/*
+================================
+ start home-footer section (special)
+================================
+ */
+
+.Home-footer {
+    height: 350px;
+    background-image: url(../img/html-color-codes-color-tutorials-hero-00e10b1f.jpg);
+}
+
+/*
+================================
+ end home-footer section
+================================
+ */

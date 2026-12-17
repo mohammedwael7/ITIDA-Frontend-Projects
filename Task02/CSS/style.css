@@ -1,0 +1,133 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    background-color: #f0f2f5;
+}
+
+.clear{
+    clear: both;
+}
+
+span{
+    font-weight: 700;
+}
+
+/*
+===================================
+Start Facebook-content section 
+===================================
+*/
+
+.Facebook-content{
+    width: 70%;
+    margin: 15% auto;
+}
+
+
+/*
+===================================
+Start Left-content section 
+===================================
+*/
+.left-content{
+    float: left;
+    margin-top: 50px;
+
+}
+
+.left-content h2{
+    color: #1877f2;
+    font-size: 50px;
+    font-family: system-ui;
+}
+
+.left-content p{
+    font-size: 30px;
+    margin-top: 10px;
+}
+
+
+/*
+===================================
+Start right-content section 
+===================================
+*/
+.right-content{
+    float: right;
+}
+
+.right-content form{
+    background-color: #fff;
+    border-radius: 10px;
+    border: 1px groove #00000031;
+    padding:20px ;
+    text-align: center;
+    margin-bottom: 20px;
+    width: 340px;
+}
+
+.right-content form input{
+    padding: 10px 20px;
+    width: 90%;
+    border: 1px solid #00000031;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+/* 
+.right-content form input:focus-visible{
+    outline: 1px solid #00f;
+} 
+*/
+.right-content form input[type ="submit"]{
+    background-color: #1877f2;
+    color: #fff;
+    width: 100%;
+    border-style: none;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.right-content form a:nth-of-type(1){
+    display: block;
+    margin-bottom: 5px;
+    color: #0866ff;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size:14px ;
+    letter-spacing: 1px;
+}
+.right-content form hr{
+    display: block;
+    margin: 0px auto;
+    width: 90%;
+    border-color: #fff;
+}
+.right-content form a:nth-of-type(2){
+    text-decoration: none;
+    background-color: #42b72a;
+    color: #fff;
+    margin: 0 auto;
+    display: block;
+    text-align: center;
+    width: fit-content;
+    padding: 10px 20px;
+    margin-top: 20px;
+    border-radius: 6px;
+    border-style: none;
+    font-size: 16px;
+    font-weight: 600;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.right-content p{
+    width: fit-content;
+    margin: auto;
+    font-size: 14px;
+}
+/*
+===================================
+End Facebook-content section 
+===================================
+*/
